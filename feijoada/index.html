@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Feijoada completa servida toda quarta e sábado."
+    />
+    <title>🍲 Feijoada da Vó</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#" class="logo" aria-label="🍲 Feijoada da Vó — página inicial"
+          ><b>🍲 Feijoada da Vó Zefa</b></a
+        >
+        <nav aria-label="Menu principal">
+          <ul class="nav-list">
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#lista">Lista</a></li>
+            <li><a href="#cardapio">Cardápio</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <h1 id="hero-title"><b>🍲 Feijoada da Vó</b></h1>
+          <p class="lead">
+            <b>Feijoada completa servida toda quarta e sábado.</b>
+          </p>
+          <a class="btn" href="#cardapio">Ver cardápio</a>
+        </div>
+      </section>
+
+      <section id="sobre" class="section" aria-labelledby="sobre-title">
+        <div class="container">
+          <h2 id="sobre-title">Sobre nós</h2>
+          <p>
+            <b
+              >A Feijoada da Vó nasceu da paixão pela comida caseira e pelas
+              receitas de família. Com muito carinho e tradição, oferece uma
+              feijoada saborosa, preparada com ingredientes selecionados e
+              aquele tempero especial que lembra comida de vó.</b
+            >
+          </p>
+        </div>
+      </section>
+
+      <section
+        id="lista"
+        class="section section--alt"
+        aria-labelledby="lista-title"
+      >
+        <div class="container">
+          <h2 id="lista-title">Lista</h2>
+
+          <div class="lista-grid">
+            <article class="lista-col" aria-labelledby="lista-titulo-esq">
+              <h3 id="lista-titulo-esq" class="lista-col__titulo">
+                Porções da casa
+              </h3>
+              <p><strong>Torresmo</strong></p>
+              <p><strong>Calabresa acebolada</strong></p>
+              <p><strong>Linguiça toscana</strong></p>
+              <p><strong>Costelinha suína</strong></p>
+              <p><strong>Bacon frito</strong></p>
+              <p><strong>Couve refogado</strong></p>
+              <p><strong>Farofa especial</strong></p>
+              <p><strong>Arroz a parte</strong></p>
+              <p><strong>Vinagrete</strong></p>
+              <p><strong>Banana a milanesa</strong></p>
+              <p><strong>Mandioca frita</strong></p>
+              <p><strong>Batata frita</strong></p>
+              <p><strong>Ovo frito</strong></p>
+              <p><strong>Carne seca acebolada</strong></p>
+              <p><strong>pernil desfiado</strong></p>
+            </article>
+
+            <article class="lista-col" aria-labelledby="lista-titulo-dir">
+              <h3 id="lista-titulo-dir" class="lista-col__titulo">
+                Sobremesas
+              </h3>
+              <p><strong>Torta de maçã</strong></p>
+              <p><strong>Pudim de leite condensado</strong></p>
+              <p><strong>Mousse de maracujá</strong></p>
+              <p><strong>Mousse de limão</strong></p>
+              <p><strong>Brigadeiro</strong></p>
+              <p><strong>Beijinho</strong></p>
+              <p><strong>Cocada</strong></p>
+              <p><strong>Doce leite</strong></p>
+              <p><strong>Romeu e julieta</strong></p>
+              <p><strong>Canjica doce</strong></p>
+              <p><strong>Arroz doce</strong></p>
+              <p><strong>Manjar de coco</strong></p>
+              <p><strong>Bolo de fubá</strong></p>
+              <p><strong>Torta de limão</strong></p>
+              <p><strong>Torta holandesa</strong></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="cardapio"
+        class="section section--alt"
+        aria-labelledby="cardapio-title"
+      >
+        <div class="container">
+          <h2 id="cardapio-title">Cardápio</h2>
+          <ul class="cards" id="lista-itens" aria-live="polite">
+            <!-- Itens injetados via JS a partir de js/dados.js -->
+          </ul>
+        </div>
+      </section>
+
+      <section id="contato" class="section" aria-labelledby="contato-title">
+        <div class="container">
+          <h2 id="contato-title">Deixe seu Feedback</h2>
+          <form class="form" novalidate aria-describedby="form-help">
+            <h3 id="form-help" class="muted">
+              Sua opnião é muito importante para nós 😊
+            </h3>
+
+            <div class="field">
+              <label for="nome">Nome</label>
+              <input
+                id="nome"
+                name="nome"
+                type="text"
+                required
+                autocomplete="name"
+                aria-required="true"
+              />
+            </div>
+            <div class="field">
+              <label for="mensagem">envie seu FeedBack aqui!</label>
+              <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+            </div>
+
+            <div class="field">
+
+
+            </div>
+
+            <button type="submit" class="btn">Enviar</button>
+            <p id="form-status" role="status" class="form-status"></p>
+            <!-- Botão Flutuante do WhatsApp -->
+<h2>⬇ Clique aqui e fale conosco!</h2>
+<a href="https://wa.me/1xxxxxx" class="botao-whatsapp" target="_blank">
+    <img src="img/img2.jpg" width="100px" height="75px"   alt="Fale conosco no WhatsApp">
+</a>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container">
+       
+        <p>
+          <h3>Nos encontre aqui ⬇</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d116968.5702289196!2d-46.7750217535948!3d-23.63057791718267!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce418487ca992f%3A0xeaf5a15159a2068f!2sA%20Casa%20da%20Feijoada!5e0!3m2!1spt-BR!2sbr!4v1778680427449!5m2!1spt-BR!2sbr"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </p>
+         <p>
+          © <span id="ano"></span> Feijoada da Vó. Projeto Profissional —
+          Empresa InovaMax · Henzo/Luis/Sarah/Yarah/Jose.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/dados.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
